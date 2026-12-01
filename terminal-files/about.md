@@ -8,7 +8,7 @@ Kolhapur Institute of Technology · 2023–present
 CGPA: 8.87
 
 ## Open source
-Authored [SeriousDB PR #137](https://github.com/danieldeer/seriousdb/pull/137), proposing centralized logging, configurable log levels, safer exception handling, and nine tests. Closed as overlapping work with #119; not merged.
+Contributed [SeriousDB PR #200](https://github.com/danieldeer/seriousdb/pull/200), adding centralized logging with configurable log levels, consistent structured log formatting, exception stack traces, and tests. Merged.
 
 ## Toolkit
 Go · Python · JavaScript · TypeScript · React · PostgreSQL · RabbitMQ · LangChain · Docker
