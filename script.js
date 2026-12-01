@@ -249,7 +249,7 @@ if (screen && terminal && form && input && prompt) {
     add(command, 'command');
     const [verb, ...args] = command.split(/\s+/);
     if (verb === 'help') {
-      add('Commands: ls, cat <file>, vim <file>, clear, whoami');
+      add('Commands: ls, cat <file>, vim <file>, clear, whoami, neofetch');
       add('Files: work.md  hackathons.md  about.md  contact.md', 'accent');
       add('In vim: h/j/k/l, w/b, gg, G, :e <file>, :next, :prev, :q');
     } else if (verb === 'ls') {
@@ -263,6 +263,12 @@ if (screen && terminal && form && input && prompt) {
       add('usage: vim <file.md>', 'alert');
     } else if (verb === 'whoami') {
       add('Aditya Sutar · developer · Pune, India');
+    } else if (verb === 'neofetch') {
+      add('      /\\_/\\', 'accent');
+      add('     ( o.o )      Aditya Sutar');
+      add('      > ^ <       Full-stack developer');
+      add('                    Pune, India');
+      add('                    Backend · AI · distributed systems', 'good');
     } else if (verb === 'clear') {
       transcript.length = 0;
     } else {
@@ -356,7 +362,7 @@ if (screen && terminal && form && input && prompt) {
     }
   });
 
-  add('Welcome, Aditya. This little terminal is read-only.', 'good');
+  add('Welcome. This little terminal is read-only.', 'good');
   add("Try 'help' to see what's here, or run 'ls'.", 'dim');
   drawShell();
 }
